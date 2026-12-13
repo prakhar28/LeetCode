@@ -4,6 +4,7 @@ This log fills itself in automatically. A GitHub Action records each day's probl
 
 | Date | # | Problem | Difficulty | Topics |
 |---|---|---|---|---|
+| 2026-12-13 | 1844 | [Replace All Digits with Characters](2026-12-13-replace-all-digits-with-characters.md) | Easy | String |
 | 2026-12-12 | 3732 | [Maximum Product of Three Elements After One Replacement](2026-12-12-maximum-product-of-three-elements-after-one-replacement.md) | Medium | Array, Math, Greedy, Sorting |
 | 2026-12-11 | 3983 | [Subsequence After One Replacement](2026-12-11-subsequence-after-one-replacement.md) | Medium | Two Pointers, String |
 | 2026-12-10 | 2295 | [Replace Elements in an Array](2026-12-10-replace-elements-in-an-array.md) | Medium | Array, Hash Table, Simulation |
