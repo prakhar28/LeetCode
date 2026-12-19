@@ -4,6 +4,7 @@ This log fills itself in automatically. A GitHub Action records each day's probl
 
 | Date | # | Problem | Difficulty | Topics |
 |---|---|---|---|---|
+| 2026-12-19 | 1961 | [Check If String Is a Prefix of Array](2026-12-19-check-if-string-is-a-prefix-of-array.md) | Easy | Array, Two Pointers, String |
 | 2026-12-17 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](2026-12-17-longest-arithmetic-sequence-after-changing-at-most-one-element.md) | Medium | Array, Enumeration |
 | 2026-12-16 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](2026-12-16-longest-non-decreasing-subarray-after-replacing-at-most-one-element.md) | Medium | Array, Dynamic Programming |
 | 2026-12-13 | 1844 | [Replace All Digits with Characters](2026-12-13-replace-all-digits-with-characters.md) | Easy | String |
