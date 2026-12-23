@@ -4,6 +4,7 @@ This log fills itself in automatically. A GitHub Action records each day's probl
 
 | Date | # | Problem | Difficulty | Topics |
 |---|---|---|---|---|
+| 2026-12-23 | 2262 | [Total Appeal of A String](2026-12-23-total-appeal-of-a-string.md) | Hard | Hash Table, String, Dynamic Programming |
 | 2026-12-22 | 3545 | [Minimum Deletions for At Most K Distinct Characters](2026-12-22-minimum-deletions-for-at-most-k-distinct-characters.md) | Easy | Hash Table, String, Greedy, Sorting, Counting |
 | 2026-12-20 | 2104 | [Sum of Subarray Ranges](2026-12-20-sum-of-subarray-ranges.md) | Medium | Array, Stack, Monotonic Stack |
 | 2026-12-19 | 1961 | [Check If String Is a Prefix of Array](2026-12-19-check-if-string-is-a-prefix-of-array.md) | Easy | Array, Two Pointers, String |
