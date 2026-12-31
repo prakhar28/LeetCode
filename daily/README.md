@@ -4,6 +4,7 @@ This log fills itself in automatically. A GitHub Action records each day's probl
 
 | Date | # | Problem | Difficulty | Topics |
 |---|---|---|---|---|
+| 2026-12-31 | 1791 | [Find Center of Star Graph](2026-12-31-find-center-of-star-graph.md) | Easy | Graph Theory |
 | 2026-12-30 | 2053 | [Kth Distinct String in an Array](2026-12-30-kth-distinct-string-in-an-array.md) | Easy | Array, Hash Table, String, Counting |
 | 2026-12-27 | 3894 | [Traffic Signal Color](2026-12-27-traffic-signal-color.md) | Easy | Math, String, Simulation |
 | 2026-12-26 | 3842 | [Toggle Light Bulbs](2026-12-26-toggle-light-bulbs.md) | Easy | Array, Hash Table, Sorting, Simulation |
